@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local environment / test secrets (never commit)
+.env
+.environment
+
+# Zapier deploy credentials (lives in ~/.zapierrc; never commit)
+.zapierrc
+
+# Editor / OS
+.cursor
+.DS_Store
+.idea/
+.vscode/
+
+# Test coverage
+coverage/
+.nyc_output/

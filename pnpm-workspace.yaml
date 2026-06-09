@@ -1,0 +1,13 @@
+# Supply-chain protection: refuse package versions published less than 7 days
+# ago (10080 minutes), including transitive dependencies. Newly published
+# (potentially compromised) versions are quarantined until they have had time
+# to be flagged and pulled.
+minimumReleaseAge: 10080
+
+# Add `name@version` or glob patterns here to let a specific critical hotfix
+# bypass the cooldown when you explicitly need it.
+minimumReleaseAgeExclude: []
+
+# Produce a flat node_modules (no symlinks) so the dependency tree Zapier zips
+# and ships to its runtime is plain and self-contained.
+nodeLinker: hoisted
