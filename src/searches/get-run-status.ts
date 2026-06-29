@@ -33,9 +33,9 @@ export default defineSearch({
   noun: 'Run',
 
   display: {
-    label: 'Get Run Status',
+    label: 'Find Run Status',
     description:
-      'Look up the current status and result of a StealthGPT run by its run ID. Useful for poll-based workflows or reconciling earlier runs.',
+      'Finds a previously started run by its ID and returns its status and result.',
   },
 
   operation: {

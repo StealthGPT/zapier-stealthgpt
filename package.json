@@ -1,6 +1,6 @@
 {
   "name": "zapier-stealthgpt",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "StealthGPT for Zapier — generate natural, human, publish-ready long-form content and humanize existing text via the StealthGPT API.",
   "license": "MIT",
   "type": "module",

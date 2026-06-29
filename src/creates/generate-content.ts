@@ -15,7 +15,7 @@ export default defineCreate({
   display: {
     label: 'Generate Long-Form Content',
     description:
-      'Run the StealthGPT Stealth Agent to research, draft, and humanize long-form content, returning publish-ready markdown. This step waits for the run to finish.',
+      'Generates natural, human, publish-ready long-form content from a prompt and returns it as Markdown.',
   },
 
   operation: {

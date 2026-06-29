@@ -15,7 +15,7 @@ export default defineCreate({
   display: {
     label: 'Humanize Text',
     description:
-      'Rewrite existing text into natural, human, publish-ready output via the StealthGPT humanizer. This step waits for the run to finish.',
+      'Humanizes existing text into natural, human, publish-ready output.',
   },
 
   operation: {

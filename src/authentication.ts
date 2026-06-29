@@ -21,7 +21,7 @@ export default {
 
   test,
 
-  // `test` returns the balance response, so `{{json.credits}}` is the
-  // remaining prepaid word balance.
-  connectionLabel: 'StealthGPT ({{json.credits}} credits)',
+  // No suitable per-account identifier (email/name) is returned by the balance
+  // endpoint, so we leave the connection label blank and let Zapier
+  // number-label connections, per the publishing requirements.
 } satisfies Authentication;
